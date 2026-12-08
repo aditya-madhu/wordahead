@@ -1,10 +1,37 @@
 # WordAhead
 
-[Open the live WordAhead editor](https://wordahead.onrender.com) · Hosted on Render Free with the n-gram baseline and saved benchmark comparisons.
+**[Try the live WordAhead editor](https://wordahead.onrender.com/)**
 
-WordAhead is a local English writing editor that suggests the next word or finishes the word at the caret. It compares an interpolated n-gram baseline trained on public-domain fiction with a CPU DistilGPT2 reranker. The portfolio question is how many typing actions each engine saves for the latency it adds.
+WordAhead predicts the next English word or finishes the word at the caret. The free hosted editor uses an n-gram model trained on *Alice’s Adventures in Wonderland*. Its benchmark view compares typing actions saved and response time with an optional CPU DistilGPT2 reranker.
 
-![The running editor completing ZoneCast from earlier in the draft](docs/editor.png)
+## Try it in the hosted app
+
+Choose **Load a sample → Project update**. The draft mentions `ZoneCast` once, then ends with `Zo`. Press **Tab** to accept the suggested spelling. The editor counts five keys saved because one Tab inserts the six remaining letters.
+
+![Hosted editor offering ZoneCast for the prefix Zo after the name appeared earlier in the draft](docs/hosted-editor.png)
+
+Open **Benchmark → Writing domain → project** to compare the models on project updates. The table shows how often the intended word entered the candidate pool, how many keys each method saved per 1,000, and how long predictions took. Transformer rows are saved evaluation results. Live transformer inference is available in the optional local setup.
+
+![Hosted benchmark showing candidate recall, top-three accuracy, keystroke savings and latency for project updates](docs/hosted-benchmark.png)
+
+## How a suggestion reaches the editor
+
+```mermaid
+flowchart TD
+    A["Text before the caret"] --> B{"Typing a word?"}
+    B -->|Yes| C["Find words matching the prefix"]
+    B -->|No| D["Find likely next words"]
+    C --> E["Rank using unigram, bigram and trigram counts"]
+    D --> E
+    A -->|Draft vocabulary enabled| F["Find a recent matching draft word"]
+    E --> G["Merge and deduplicate candidates"]
+    F --> G
+    G -->|Hosted baseline| H["Show up to three suggestions"]
+    G -->|Optional local reranker| I["Score whole candidates with DistilGPT2"]
+    I --> H
+```
+
+Click a suggestion or press **Tab** for the first one. WordAhead replaces the active word, keeps surrounding punctuation and leaves the caret after the completion.
 
 ## Start the editor
 
