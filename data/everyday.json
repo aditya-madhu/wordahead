@@ -1,0 +1,14 @@
+{
+  "email": {
+    "dev":["Dear Tara, please send the invoice today. Tara will review the invoice.","Can you check my outline before lunch? The outline is attached."],
+    "test":["Hello Nisha, the slides are ready. Nisha requested the slides yesterday.","Please forward the itinerary to Mira. The itinerary includes the return train."]
+  },
+  "study": {
+    "dev":["A queue serves the earliest arrival. Each queue stores pending jobs.","The nucleus stores genetic material. Draw the nucleus beside the membrane."],
+    "test":["Relocation adjusts an address during loading. Relocation preserves the intended reference.","Dijkstra selects the nearest vertex. Each vertex has a tentative distance."]
+  },
+  "project": {
+    "dev":["CardioLens passed validation today. Tomorrow CardioLens enters the review queue.","FocusLock restores timers after restart. FocusLock now records the expiry time."],
+    "test":["ZoneCast predicts demand by district. ZoneCast now exports district totals.","The parser accepts quoted strings. The parser preserves whitespace inside strings."]
+  }
+}

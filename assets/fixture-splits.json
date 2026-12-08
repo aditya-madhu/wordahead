@@ -1,0 +1,73 @@
+{
+  "name": "Original fiction fixture",
+  "fixture": true,
+  "manifest_sha": "339cc35ca5d627539f70a0fba9ae2e5481c42183fd80a60f757636754028c718",
+  "docs": [
+    {
+      "title": "Lantern",
+      "author": "WordAhead original",
+      "id": "lantern",
+      "url": "local:fixture/lantern.txt",
+      "date": "2026-12-08",
+      "work": "lantern",
+      "split": "train",
+      "path": "fixture/lantern.txt",
+      "content_sha": "39c9c97e5c6df215de50f9dfead5f74f87c9504111a3ab9781618df5cc94324f"
+    },
+    {
+      "title": "Ferry",
+      "author": "WordAhead original",
+      "id": "ferry",
+      "url": "local:fixture/ferry.txt",
+      "date": "2026-12-08",
+      "work": "ferry",
+      "split": "train",
+      "path": "fixture/ferry.txt",
+      "content_sha": "ddba0dfe5f1697913790be6e12834baaf7cda8ee6ae2c658451de854d9b2a6a1"
+    },
+    {
+      "title": "Clock",
+      "author": "WordAhead original",
+      "id": "clock",
+      "url": "local:fixture/clock.txt",
+      "date": "2026-12-08",
+      "work": "clock",
+      "split": "dev",
+      "path": "fixture/clock.txt",
+      "content_sha": "7e3c9ea40da176c2f5d6467e39f565df6c167b9426b9ffffb1e4c6b51cb50172"
+    },
+    {
+      "title": "Bridge",
+      "author": "WordAhead original",
+      "id": "bridge",
+      "url": "local:fixture/bridge.txt",
+      "date": "2026-12-08",
+      "work": "bridge",
+      "split": "test",
+      "path": "fixture/bridge.txt",
+      "content_sha": "9a4d9123e0a4a9e9b505feeba3aeb9bce7e1365afa4f6b361cb9562b1f2c41e5"
+    }
+  ],
+  "stats": {
+    "train": {
+      "documents": 2,
+      "words": 106,
+      "vocabulary": 46,
+      "training_token_coverage": 1.0
+    },
+    "dev": {
+      "documents": 1,
+      "words": 19,
+      "vocabulary": 15,
+      "training_token_coverage": 0.7894736842105263
+    },
+    "test": {
+      "documents": 1,
+      "words": 23,
+      "vocabulary": 17,
+      "training_token_coverage": 0.8695652173913043
+    }
+  },
+  "ambiguous": [],
+  "normalization": "ascii-english-v1: lowercase; internal apostrophe; hyphen separates; .!? and newline reset"
+}

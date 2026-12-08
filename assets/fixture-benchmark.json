@@ -1,0 +1,283 @@
+{
+  "source": "Original fiction fixture",
+  "fixture": true,
+  "split": "test",
+  "subset": "Centered contiguous passage, up to 240 words per test work",
+  "manifest_sha": "339cc35ca5d627539f70a0fba9ae2e5481c42183fd80a60f757636754028c718",
+  "test_ids": [
+    "bridge"
+  ],
+  "stats": {
+    "train": {
+      "documents": 2,
+      "words": 106,
+      "vocabulary": 46,
+      "training_token_coverage": 1.0
+    },
+    "dev": {
+      "documents": 1,
+      "words": 19,
+      "vocabulary": 15,
+      "training_token_coverage": 0.7894736842105263
+    },
+    "test": {
+      "documents": 1,
+      "words": 23,
+      "vocabulary": 17,
+      "training_token_coverage": 0.8695652173913043
+    }
+  },
+  "model": {
+    "corpus": "Original fiction fixture",
+    "dev_top3_hits": [
+      9,
+      9,
+      9
+    ],
+    "manifest_sha": "339cc35ca5d627539f70a0fba9ae2e5481c42183fd80a60f757636754028c718",
+    "normalization": "ascii-english-v1: lowercase; internal apostrophe; hyphen separates; .!? and newline reset",
+    "version": 1,
+    "vocabulary": 46,
+    "weights": [
+      0.1,
+      0.3,
+      0.6
+    ]
+  },
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "processor": "AMD EPYC 9V74 80-Core Processor",
+  "python": "3.12.16",
+  "checkpoint": "distilbert/distilgpt2",
+  "revision": "2290a62682d06624634c1f46a6ad5be0f47f38aa",
+  "candidate_cap": 12,
+  "context_tokens": 64,
+  "models": {
+    "ngram": {
+      "metrics": {
+        "all": {
+          "n": 82,
+          "top1": 0.6707317073170732,
+          "top3": 0.7560975609756098,
+          "coverage": 0.9390243902439024,
+          "recall": 0.8170731707317073,
+          "oov": 12,
+          "oov_top3": 0,
+          "p50_ms": 0.006349499926727731,
+          "p95_ms": 0.013229999922259594
+        },
+        "next": {
+          "n": 23,
+          "top1": 0.43478260869565216,
+          "top3": 0.5652173913043478,
+          "coverage": 1.0,
+          "recall": 0.7391304347826086,
+          "oov": 3,
+          "oov_top3": 0,
+          "p50_ms": 0.008643000001029577,
+          "p95_ms": 0.013850999948772369
+        },
+        "prefix 1": {
+          "n": 22,
+          "top1": 0.7272727272727273,
+          "top3": 0.8181818181818182,
+          "coverage": 1.0,
+          "recall": 0.8636363636363636,
+          "oov": 3,
+          "oov_top3": 0,
+          "p50_ms": 0.006414499921447714,
+          "p95_ms": 0.009734999821375823
+        },
+        "prefix 2": {
+          "n": 22,
+          "top1": 0.7727272727272727,
+          "top3": 0.8636363636363636,
+          "coverage": 0.9090909090909091,
+          "recall": 0.8636363636363636,
+          "oov": 3,
+          "oov_top3": 0,
+          "p50_ms": 0.005488499937200686,
+          "p95_ms": 0.007331000006161048
+        },
+        "prefix 3": {
+          "n": 15,
+          "top1": 0.8,
+          "top3": 0.8,
+          "coverage": 0.8,
+          "recall": 0.8,
+          "oov": 3,
+          "oov_top3": 0,
+          "p50_ms": 0.0053080000270711025,
+          "p95_ms": 0.007411000069623697
+        }
+      },
+      "load_ms": 0.3161570000429492,
+      "keys": 132,
+      "accepted": 19,
+      "saved": 54,
+      "failures": [
+        {
+          "context": "The little gate ",
+          "target": "stood",
+          "predicted": [
+            "opened",
+            "and",
+            "lay"
+          ]
+        },
+        {
+          "context": "The little gate stood ",
+          "target": "beside",
+          "predicted": [
+            "the",
+            "gate",
+            "little"
+          ]
+        },
+        {
+          "context": "The little gate stood beside the river. The ",
+          "target": "keeper",
+          "predicted": [
+            "little",
+            "lantern",
+            "ferryman"
+          ]
+        },
+        {
+          "context": " little gate stood beside the river. The keeper ",
+          "target": "lifted",
+          "predicted": [
+            "closed",
+            "lit",
+            "the"
+          ]
+        },
+        {
+          "context": "beside the river. The keeper lifted the lantern ",
+          "target": "and",
+          "predicted": [
+            "hung",
+            "shone",
+            "the"
+          ]
+        }
+      ]
+    },
+    "transformer": {
+      "metrics": {
+        "all": {
+          "n": 82,
+          "top1": 0.573170731707317,
+          "top3": 0.7317073170731707,
+          "coverage": 0.9390243902439024,
+          "recall": 0.8170731707317073,
+          "oov": 12,
+          "oov_top3": 0,
+          "p50_ms": 43.147029500005374,
+          "p95_ms": 83.83271700017758
+        },
+        "next": {
+          "n": 23,
+          "top1": 0.21739130434782608,
+          "top3": 0.43478260869565216,
+          "coverage": 1.0,
+          "recall": 0.7391304347826086,
+          "oov": 3,
+          "oov_top3": 0,
+          "p50_ms": 75.91092999996363,
+          "p95_ms": 99.38544399983584
+        },
+        "prefix 1": {
+          "n": 22,
+          "top1": 0.6363636363636364,
+          "top3": 0.8636363636363636,
+          "coverage": 1.0,
+          "recall": 0.8636363636363636,
+          "oov": 3,
+          "oov_top3": 0,
+          "p50_ms": 41.9296935000375,
+          "p95_ms": 52.71196199987571
+        },
+        "prefix 2": {
+          "n": 22,
+          "top1": 0.7272727272727273,
+          "top3": 0.8636363636363636,
+          "coverage": 0.9090909090909091,
+          "recall": 0.8636363636363636,
+          "oov": 3,
+          "oov_top3": 0,
+          "p50_ms": 40.5617805000702,
+          "p95_ms": 49.42105800000718
+        },
+        "prefix 3": {
+          "n": 15,
+          "top1": 0.8,
+          "top3": 0.8,
+          "coverage": 0.8,
+          "recall": 0.8,
+          "oov": 3,
+          "oov_top3": 0,
+          "p50_ms": 38.9914370000497,
+          "p95_ms": 102.75277200003075
+        }
+      },
+      "load_ms": 5224.283838000019,
+      "keys": 132,
+      "accepted": 18,
+      "saved": 48,
+      "failures": [
+        {
+          "context": "",
+          "target": "the",
+          "predicted": [
+            "beyond",
+            "i'll",
+            "in"
+          ]
+        },
+        {
+          "context": "The little ",
+          "target": "gate",
+          "predicted": [
+            "little",
+            "boat",
+            "and"
+          ]
+        },
+        {
+          "context": "The little gate ",
+          "target": "stood",
+          "predicted": [
+            "and",
+            "opened",
+            "the"
+          ]
+        },
+        {
+          "context": "The little gate stood ",
+          "target": "beside",
+          "predicted": [
+            "and",
+            "the",
+            "beyond"
+          ]
+        },
+        {
+          "context": "The little gate stood beside the ",
+          "target": "river",
+          "predicted": [
+            "gate",
+            "little",
+            "bridge"
+          ]
+        }
+      ]
+    }
+  },
+  "unavailable": [],
+  "cpu_threads_cap": 4,
+  "packages": {
+    "torch": "2.8.0+cpu",
+    "transformers": "4.57.6"
+  },
+  "conclusion": "Demo default: N-gram baseline. Choose the greatest simulated savings among engines with warm p95 at or below 100 ms; if neither qualifies, choose the faster engine."
+}

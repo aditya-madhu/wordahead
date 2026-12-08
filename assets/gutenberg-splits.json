@@ -1,0 +1,68 @@
+{
+  "name": "Gutenberg fiction \u2022 three authors",
+  "fixture": false,
+  "manifest_sha": "ba468ac6bc17816cac247d7af02655de9f2fd3c53704c392669242da31677e3a",
+  "docs": [
+    {
+      "id": "11",
+      "title": "Alice\u2019s Adventures in Wonderland",
+      "author": "Lewis Carroll",
+      "work": "11",
+      "url": "https://www.gutenberg.org/ebooks/11",
+      "mirror": "https://github.com/GITenberg/Alice-s-Adventures-in-Wonderland_11/blob/master/11.txt",
+      "sha256": "0f9ea0b148d553177962a25edd2f56d36342c22576a3253a127b4fbeffa5687d",
+      "date": "2026-12-08",
+      "split": "train",
+      "path": "raw/11.txt",
+      "content_sha": "74892391429550644d3773cb54a6ee3c0d46a2ed4c254d563d4a3e835aaca2da"
+    },
+    {
+      "id": "55",
+      "title": "The Wonderful Wizard of Oz",
+      "author": "L. Frank Baum",
+      "work": "55",
+      "url": "https://www.gutenberg.org/ebooks/55",
+      "mirror": "https://github.com/GITenberg/The-Wonderful-Wizard-of-Oz_55/blob/master/55.txt",
+      "sha256": "18274f31ae11aea07ea9b4f707998636c6f75d784c60d7e8fea0b4d5c2d77af6",
+      "date": "2026-12-08",
+      "split": "dev",
+      "path": "raw/55.txt",
+      "content_sha": "69446befb9e1c594a31ffe0ed5aa56003896cebe41850d06185dac9c8306d86a"
+    },
+    {
+      "id": "236",
+      "title": "The Jungle Book",
+      "author": "Rudyard Kipling",
+      "work": "236",
+      "url": "https://www.gutenberg.org/ebooks/236",
+      "mirror": "https://github.com/GITenberg/The-Jungle-Book_236/blob/master/236.txt",
+      "sha256": "e78970f1aa6734f575b0721616424b7253060df1d81f82c513f34ae07cca0282",
+      "date": "2026-12-08",
+      "split": "test",
+      "path": "raw/236.txt",
+      "content_sha": "63914f121f085ff0cd4a6354a87bca9d9bf8947a3375f68f3e1bc16cae8fe2c2"
+    }
+  ],
+  "stats": {
+    "train": {
+      "documents": 1,
+      "words": 26704,
+      "vocabulary": 2634,
+      "training_token_coverage": 1.0
+    },
+    "dev": {
+      "documents": 1,
+      "words": 39665,
+      "vocabulary": 2935,
+      "training_token_coverage": 0.8418504979200807
+    },
+    "test": {
+      "documents": 1,
+      "words": 51761,
+      "vocabulary": 4689,
+      "training_token_coverage": 0.7961013117984583
+    }
+  },
+  "ambiguous": [],
+  "normalization": "ascii-english-v1: lowercase; internal apostrophe; hyphen separates; .!? and newline reset"
+}

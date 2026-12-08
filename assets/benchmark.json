@@ -1,0 +1,283 @@
+{
+  "source": "Gutenberg fiction \u2022 three authors",
+  "fixture": false,
+  "split": "test",
+  "subset": "Centered contiguous passage, up to 240 words per test work",
+  "manifest_sha": "ba468ac6bc17816cac247d7af02655de9f2fd3c53704c392669242da31677e3a",
+  "test_ids": [
+    "236"
+  ],
+  "stats": {
+    "train": {
+      "documents": 1,
+      "words": 26704,
+      "vocabulary": 2634,
+      "training_token_coverage": 1.0
+    },
+    "dev": {
+      "documents": 1,
+      "words": 39665,
+      "vocabulary": 2935,
+      "training_token_coverage": 0.8418504979200807
+    },
+    "test": {
+      "documents": 1,
+      "words": 51761,
+      "vocabulary": 4689,
+      "training_token_coverage": 0.7961013117984583
+    }
+  },
+  "model": {
+    "corpus": "Gutenberg fiction \u2022 three authors",
+    "dev_top3_hits": [
+      38,
+      39,
+      38
+    ],
+    "manifest_sha": "ba468ac6bc17816cac247d7af02655de9f2fd3c53704c392669242da31677e3a",
+    "normalization": "ascii-english-v1: lowercase; internal apostrophe; hyphen separates; .!? and newline reset",
+    "version": 1,
+    "vocabulary": 2634,
+    "weights": [
+      0.2,
+      0.4,
+      0.4
+    ]
+  },
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "processor": "AMD EPYC 9V74 80-Core Processor",
+  "python": "3.12.16",
+  "checkpoint": "distilbert/distilgpt2",
+  "revision": "2290a62682d06624634c1f46a6ad5be0f47f38aa",
+  "candidate_cap": 12,
+  "context_tokens": 64,
+  "models": {
+    "ngram": {
+      "metrics": {
+        "all": {
+          "n": 788,
+          "top1": 0.29949238578680204,
+          "top3": 0.42258883248730966,
+          "coverage": 0.9860406091370558,
+          "recall": 0.5647208121827412,
+          "oov": 180,
+          "oov_top3": 0,
+          "p50_ms": 0.038243000062720967,
+          "p95_ms": 0.26141400007873017
+        },
+        "next": {
+          "n": 240,
+          "top1": 0.11666666666666667,
+          "top3": 0.22083333333333333,
+          "coverage": 1.0,
+          "recall": 0.31666666666666665,
+          "oov": 47,
+          "oov_top3": 0,
+          "p50_ms": 0.03944950003642589,
+          "p95_ms": 0.3965480000260868
+        },
+        "prefix 1": {
+          "n": 234,
+          "top1": 0.2948717948717949,
+          "top3": 0.4444444444444444,
+          "coverage": 1.0,
+          "recall": 0.6538461538461539,
+          "oov": 47,
+          "oov_top3": 0,
+          "p50_ms": 0.10155799998301518,
+          "p95_ms": 0.25845000004665053
+        },
+        "prefix 2": {
+          "n": 193,
+          "top1": 0.43523316062176165,
+          "top3": 0.5647668393782384,
+          "coverage": 0.9740932642487047,
+          "recall": 0.6994818652849741,
+          "oov": 46,
+          "oov_top3": 0,
+          "p50_ms": 0.02823299996634887,
+          "p95_ms": 0.05034600008002599
+        },
+        "prefix 3": {
+          "n": 121,
+          "top1": 0.45454545454545453,
+          "top3": 0.5537190082644629,
+          "coverage": 0.9504132231404959,
+          "recall": 0.6694214876033058,
+          "oov": 40,
+          "oov_top3": 0,
+          "p50_ms": 0.016004000144675956,
+          "p95_ms": 0.02429700020911696
+        }
+      },
+      "load_ms": 20.084354000118765,
+      "keys": 1247,
+      "accepted": 92,
+      "saved": 151,
+      "failures": [
+        {
+          "context": "",
+          "target": "times",
+          "predicted": [
+            "the",
+            "i",
+            "said"
+          ]
+        },
+        {
+          "context": "times ",
+          "target": "that",
+          "predicted": [
+            "as",
+            "over",
+            "five"
+          ]
+        },
+        {
+          "context": "times that ",
+          "target": "he",
+          "predicted": [
+            "she",
+            "it",
+            "the"
+          ]
+        },
+        {
+          "context": "times that he had ",
+          "target": "with",
+          "predicted": [
+            "been",
+            "to",
+            "a"
+          ]
+        },
+        {
+          "context": "times that he had with ",
+          "target": "his",
+          "predicted": [
+            "the",
+            "a",
+            "one"
+          ]
+        }
+      ]
+    },
+    "transformer": {
+      "metrics": {
+        "all": {
+          "n": 788,
+          "top1": 0.3934010152284264,
+          "top3": 0.5139593908629442,
+          "coverage": 0.9860406091370558,
+          "recall": 0.5647208121827412,
+          "oov": 180,
+          "oov_top3": 0,
+          "p50_ms": 91.25379150009394,
+          "p95_ms": 128.77281500004756
+        },
+        "next": {
+          "n": 240,
+          "top1": 0.18333333333333332,
+          "top3": 0.2916666666666667,
+          "coverage": 1.0,
+          "recall": 0.31666666666666665,
+          "oov": 47,
+          "oov_top3": 0,
+          "p50_ms": 93.23605450003924,
+          "p95_ms": 131.9798089998585
+        },
+        "prefix 1": {
+          "n": 234,
+          "top1": 0.452991452991453,
+          "top3": 0.5897435897435898,
+          "coverage": 1.0,
+          "recall": 0.6538461538461539,
+          "oov": 47,
+          "oov_top3": 0,
+          "p50_ms": 86.82648100000279,
+          "p95_ms": 127.39840800009006
+        },
+        "prefix 2": {
+          "n": 193,
+          "top1": 0.5077720207253886,
+          "top3": 0.6321243523316062,
+          "coverage": 0.9740932642487047,
+          "recall": 0.6994818652849741,
+          "oov": 46,
+          "oov_top3": 0,
+          "p50_ms": 94.35681900004056,
+          "p95_ms": 140.74309500006166
+        },
+        "prefix 3": {
+          "n": 121,
+          "top1": 0.512396694214876,
+          "top3": 0.6198347107438017,
+          "coverage": 0.9504132231404959,
+          "recall": 0.6694214876033058,
+          "oov": 40,
+          "oov_top3": 0,
+          "p50_ms": 84.48182299980544,
+          "p95_ms": 124.92369799997505
+        }
+      },
+      "load_ms": 5346.713781000062,
+      "keys": 1247,
+      "accepted": 122,
+      "saved": 227,
+      "failures": [
+        {
+          "context": "",
+          "target": "times",
+          "predicted": [
+            "alice",
+            "the",
+            "i"
+          ]
+        },
+        {
+          "context": "times ",
+          "target": "that",
+          "predicted": [
+            "the",
+            "and",
+            "to"
+          ]
+        },
+        {
+          "context": "times that ",
+          "target": "he",
+          "predicted": [
+            "the",
+            "they",
+            "is"
+          ]
+        },
+        {
+          "context": "times that he had ",
+          "target": "with",
+          "predicted": [
+            "been",
+            "a",
+            "to"
+          ]
+        },
+        {
+          "context": "times that he had with his ",
+          "target": "companions",
+          "predicted": [
+            "knuckles",
+            "first",
+            "head"
+          ]
+        }
+      ]
+    }
+  },
+  "unavailable": [],
+  "cpu_threads_cap": 4,
+  "packages": {
+    "torch": "2.8.0+cpu",
+    "transformers": "4.57.6"
+  },
+  "conclusion": "Demo default: N-gram baseline. Choose the greatest simulated savings among engines with warm p95 at or below 100 ms; if neither qualifies, choose the faster engine."
+}

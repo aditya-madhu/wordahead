@@ -1,0 +1,46 @@
+{
+  "name": "Original fiction fixture",
+  "fixture": true,
+  "works": [
+    {
+      "title": "Lantern",
+      "author": "WordAhead original",
+      "id": "lantern",
+      "url": "local:fixture/lantern.txt",
+      "date": "2026-12-08",
+      "work": "lantern",
+      "split": "train",
+      "path": "fixture/lantern.txt"
+    },
+    {
+      "title": "Ferry",
+      "author": "WordAhead original",
+      "id": "ferry",
+      "url": "local:fixture/ferry.txt",
+      "date": "2026-12-08",
+      "work": "ferry",
+      "split": "train",
+      "path": "fixture/ferry.txt"
+    },
+    {
+      "title": "Clock",
+      "author": "WordAhead original",
+      "id": "clock",
+      "url": "local:fixture/clock.txt",
+      "date": "2026-12-08",
+      "work": "clock",
+      "split": "dev",
+      "path": "fixture/clock.txt"
+    },
+    {
+      "title": "Bridge",
+      "author": "WordAhead original",
+      "id": "bridge",
+      "url": "local:fixture/bridge.txt",
+      "date": "2026-12-08",
+      "work": "bridge",
+      "split": "test",
+      "path": "fixture/bridge.txt"
+    }
+  ]
+}

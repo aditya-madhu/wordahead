@@ -1,0 +1,42 @@
+{
+  "name": "Gutenberg fiction \u2022 three authors",
+  "fixture": false,
+  "works": [
+    {
+      "id": "11",
+      "title": "Alice\u2019s Adventures in Wonderland",
+      "author": "Lewis Carroll",
+      "work": "11",
+      "url": "https://www.gutenberg.org/ebooks/11",
+      "mirror": "https://github.com/GITenberg/Alice-s-Adventures-in-Wonderland_11/blob/master/11.txt",
+      "sha256": "0f9ea0b148d553177962a25edd2f56d36342c22576a3253a127b4fbeffa5687d",
+      "date": "2026-12-08",
+      "split": "train",
+      "path": "raw/11.txt"
+    },
+    {
+      "id": "55",
+      "title": "The Wonderful Wizard of Oz",
+      "author": "L. Frank Baum",
+      "work": "55",
+      "url": "https://www.gutenberg.org/ebooks/55",
+      "mirror": "https://github.com/GITenberg/The-Wonderful-Wizard-of-Oz_55/blob/master/55.txt",
+      "sha256": "18274f31ae11aea07ea9b4f707998636c6f75d784c60d7e8fea0b4d5c2d77af6",
+      "date": "2026-12-08",
+      "split": "dev",
+      "path": "raw/55.txt"
+    },
+    {
+      "id": "236",
+      "title": "The Jungle Book",
+      "author": "Rudyard Kipling",
+      "work": "236",
+      "url": "https://www.gutenberg.org/ebooks/236",
+      "mirror": "https://github.com/GITenberg/The-Jungle-Book_236/blob/master/236.txt",
+      "sha256": "e78970f1aa6734f575b0721616424b7253060df1d81f82c513f34ae07cca0282",
+      "date": "2026-12-08",
+      "split": "test",
+      "path": "raw/236.txt"
+    }
+  ]
+}
