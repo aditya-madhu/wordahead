@@ -2,7 +2,7 @@ name: Verify WordAhead
 on: [push, pull_request]
 jobs:
   offline-fixture:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     env:
       HF_HUB_OFFLINE: "1"
       WORDAHEAD_DISABLE_TRANSFORMER: "1"

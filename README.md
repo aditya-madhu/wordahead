@@ -1,5 +1,7 @@
 # WordAhead
 
+[Open the live WordAhead editor](https://wordahead.onrender.com) · Hosted on Render Free with the n-gram baseline and saved benchmark comparisons.
+
 WordAhead is a local English writing editor that suggests the next word or finishes the word at the caret. It compares an interpolated n-gram baseline trained on public-domain fiction with a CPU DistilGPT2 reranker. The portfolio question is how many typing actions each engine saves for the latency it adds.
 
 ![The running editor completing ZoneCast from earlier in the draft](docs/editor.png)
