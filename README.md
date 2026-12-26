@@ -171,6 +171,21 @@ An empty prefix requests next-word prediction. An unmatched prefix yields a succ
 
 Use Node 22 LTS and Python 3.12. Run commands from the repository root:
 
+**Windows PowerShell**
+
+If you followed the Windows setup above, run these commands from the repository root. This keeps Playwright and pytest in the same environment as the app.
+
+```powershell
+npm --prefix web ci
+npm --prefix web test
+npm --prefix web run build
+.\.venv\Scripts\python.exe -m pip install -r requirements-test.txt
+.\.venv\Scripts\python.exe -m playwright install chromium
+.\.venv\Scripts\python.exe -m pytest -q
+```
+
+**macOS or Linux with the virtual environment activated**
+
 ```bash
 npm --prefix web ci
 npm --prefix web test
